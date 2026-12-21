@@ -160,12 +160,71 @@ dialog::backdrop{background:rgba(15,35,64,.55);backdrop-filter:blur(3px)}
 footer{padding:32px 0 40px;color:var(--muted);font-size:13px}
 footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* PNIPL spotlight */
+.spot{position:relative;overflow:hidden;color:#c9d5e4;background:radial-gradient(900px 420px at 88% -8%,rgba(127,224,207,.20),transparent 60%),radial-gradient(700px 380px at -5% 105%,rgba(80,140,255,.16),transparent 60%),linear-gradient(160deg,#0a1729,#0f2340 55%,#123a5e)}
+.spot:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.spot .wrap{position:relative}
+.spot h2,.spot h3{color:#fff}
+.spot .eyebrow{color:#7fe0cf}
+.spot .section-head{max-width:780px}
+.spot .section-head p{color:#a9b8cc}
+.spot .section-head h2 em{font-style:normal;background:linear-gradient(90deg,#7fe0cf,#8fb8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ribbon{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.12);border-radius:18px;overflow:hidden;margin-bottom:46px}
+.ribbon div{background:rgba(10,23,41,.82);padding:22px 20px}
+.ribbon strong{display:block;font:800 32px Manrope;color:#fff;line-height:1.1}
+.ribbon span{display:block;font-size:13px;color:#93a5bd;margin-top:6px}
+.flow-title{font:700 13px Inter;letter-spacing:.12em;text-transform:uppercase;color:#93a5bd;margin:0 0 16px}
+.flow{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-bottom:52px}
+.flow .track{position:absolute;left:4%;right:4%;top:50%;height:2px;background:linear-gradient(90deg,rgba(127,224,207,.1),rgba(127,224,207,.45),rgba(143,184,255,.1))}
+.flow .track i{position:absolute;top:-4px;width:10px;height:10px;border-radius:50%;background:#7fe0cf;box-shadow:0 0 14px 3px rgba(127,224,207,.7);animation:run 5s linear infinite}
+.flow .track i:nth-child(2){animation-delay:-2.5s;background:#8fb8ff;box-shadow:0 0 14px 3px rgba(143,184,255,.7)}
+@keyframes run{from{left:0}to{left:100%}}
+.node{position:relative;z-index:1;background:#12284a;border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 16px 18px;transition:transform .25s,border-color .25s}
+.node:hover{transform:translateY(-4px);border-color:rgba(127,224,207,.6)}
+.node small{font:800 11px Manrope;letter-spacing:.1em;color:#7fe0cf}
+.node b{display:block;color:#fff;font:700 16px Manrope;margin:6px 0 4px}
+.node p{margin:0;font-size:13px;line-height:1.5;color:#a9b8cc}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pillar{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:24px;backdrop-filter:blur(6px);position:relative;overflow:hidden}
+.pillar:after{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--g)}
+.pillar h3{margin:0 0 6px;font-size:19px}
+.pillar>p{margin:0 0 14px;font-size:14px;color:#a9b8cc}
+.build{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;font:500 14.5px Inter;color:#e6edf6;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:11px 14px;margin-top:8px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.build:hover,.build:focus-visible{background:rgba(127,224,207,.1);border-color:rgba(127,224,207,.5);transform:translateX(3px);outline:none}
+.build span{color:#7fe0cf;font-weight:700}
+.lead-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.lead-strip div{border:1px dashed rgba(255,255,255,.2);border-radius:14px;padding:16px 18px;font-size:14px;color:#c9d5e4}
+.lead-strip b{color:#fff}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:-12px 0 22px}
+.tab{font:600 13px Inter;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);cursor:pointer}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.project.hide{display:none}
+.project .thumb.t1{background:linear-gradient(135deg,#0f2340,#0b7a6b)}
+.project .thumb.t2{background:linear-gradient(135deg,#1b2f5e,#4a6fd1)}
+
+/* soft skills */
+.soft-head{margin:56px 0 20px}
+.soft-head h3{font-size:24px;margin:6px 0 4px}
+.soft-head p{margin:0;color:var(--muted)}
+.soft{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.soft .card{position:relative;overflow:hidden;padding:24px 20px 20px;transition:transform .2s,box-shadow .2s}
+.soft .card:before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:linear-gradient(90deg,var(--accent),#4a6fd1)}
+.soft .card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(15,35,64,.1)}
+.soft .card small{font:800 12px Manrope;color:var(--accent)}
+.soft .card h3{font-size:16px;margin:6px 0 8px}
+.soft .card p{font-size:14px}
+
 .reveal{opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s}
 .reveal.show{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 @media(max-width:960px){
-  .projects,.grid-3,.skill-groups,.ways{grid-template-columns:1fr 1fr}
+  .projects,.grid-3,.skill-groups,.ways,.soft,.pillars,.lead-strip{grid-template-columns:1fr 1fr}
+  .ribbon{grid-template-columns:repeat(3,1fr)}
+  .flow{grid-template-columns:1fr}
+  .flow .track{left:28px;right:auto;top:4%;bottom:4%;width:2px;height:auto;background:linear-gradient(180deg,rgba(127,224,207,.1),rgba(127,224,207,.45),rgba(143,184,255,.1))}
+  .flow .track i{left:-4px!important;animation-name:runv}
+  @keyframes runv{from{top:0}to{top:100%}}
   .steps{grid-template-columns:1fr 1fr}
 }
 @media(max-width:820px){
@@ -179,7 +238,8 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 }
 @media(max-width:560px){
   .wrap{padding:0 16px}
-  .projects,.grid-3,.skill-groups,.ways,.steps{grid-template-columns:1fr}
+  .projects,.grid-3,.skill-groups,.ways,.steps,.soft,.pillars,.lead-strip{grid-template-columns:1fr}
+  .ribbon{grid-template-columns:1fr 1fr}
   .project.featured{grid-column:auto}
   .dlg-head,.dlg-body{padding-left:18px;padding-right:18px}
   section{padding:64px 0}
@@ -191,7 +251,7 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 <nav><div class="wrap inner">
   <a class="brand" href="#">Lalit Nishad<span>.</span></a>
   <div class="navlinks">
-    <a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    <a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#pnipl">Piramal Nextgen</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
   </div>
   <a class="btn sm primary" href="resume.pdf" download>Résumé</a>
 </div></nav>
@@ -214,7 +274,7 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
     <div class="stat"><strong data-count="125" data-prefix="₹" data-suffix=" Cr">₹125 Cr</strong><span>Invoice tracking digitized through ERP</span></div>
     <div class="stat"><strong data-count="30" data-prefix="₹" data-suffix=" Cr">₹30 Cr</strong><span>Monthly payment outflow under oversight</span></div>
     <div class="stat"><strong data-count="48">48</strong><span>Pan-India projects delivered within 35-day targets</span></div>
-    <div class="stat"><strong data-count="50" data-suffix="+">50+</strong><span>Users trained on ERP / SaaS rollout</span></div>
+    <div class="stat"><strong data-count="50" data-suffix="+">50+</strong><span>Users onboarded across ERP & SaaS rollouts</span></div>
   </div>
 </header>
 
@@ -242,10 +302,12 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
       <div><div class="when">Oct 2025 – Present</div><div class="org">Piramal Nextgen Industries<br>Lucknow International Airport (C&I, MEP)</div></div>
       <div><h3>Sr. Executive – ERP & Projects</h3>
         <ul>
-          <li>Designed the project's <b>financial governance framework</b> (approval hierarchy, order, invoice and payment controls), now the standard for all procurement and execution spend.</li>
+          <li>Lead the <b>org-wide R'Dash ERP rollout</b>, starting with the <b>~₹347 Cr</b> Lucknow International Airport project and 50–100 users. Every work, purchase and service order is raised from the client BOQ, with budget, quantity and client-rate checks.</li>
+          <li>Designed the <b>financial governance framework</b>: order value is the hard limit for invoices and payments, and payments are approved by region, order type and amount. It is now the standard for all procurement and execution spend.</li>
           <li>Digitized <b>~₹125 Cr</b> of invoice tracking through ERP, giving oversight of <b>~₹30 Cr</b> monthly payment outflow on a single project.</li>
-          <li>Built SOPs across Contracts, Procurement, Execution and Accounts. Own the vendor lifecycle from onboarding through negotiation to performance.</li>
-          <li>Led the org-wide R'Dash ERP rollout. Built live dashboards and DPRs for leadership, plus in-house web apps for tasks, compliance, visitors, meeting rooms and site records.</li>
+          <li>Designed org-wide <b>SOPs that now run ~80–90% of operations</b> across Contracts, Purchase, Procurement, Accounts, Finance and Site. I own the vendor lifecycle from onboarding to short-close.</li>
+          <li>Built the <b>commercial and financial visibility layer</b> on top of the ERP: margin tracker, NT claims tracker, invoice register for Accounts, BOQ billing and progress hub, and cash-flow projections. I also built the all-projects data model behind the Power BI dashboards.</li>
+          <li>Built <b>12 in-house tools</b>, including NextGen Tracker (~160 users), compliance, manpower, visitor and meeting-room systems. I present every implementation to the <b>MD & Chairman</b> before go-ahead.</li>
         </ul></div>
     </div>
     <div class="card job reveal">
@@ -269,8 +331,59 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
   </div>
 </div></section>
 
+<section id="pnipl" class="spot"><div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Spotlight · Piramal Nextgen Industries (PNIPL)</div><h2>One airport project. <em>One connected system.</em></h2><p>At PNIPL I took a ₹347 Cr airport project from Excel and email chains to a connected setup: the ERP as the single source of truth, plus an automation layer that gives Contracts, Billing, Accounts and leadership the views the ERP alone couldn't.</p></div>
+
+  <div class="ribbon reveal">
+    <div><strong data-count="347" data-prefix="₹" data-suffix=" Cr">₹347 Cr</strong><span>Airport project run on the ERP</span></div>
+    <div><strong data-count="125" data-prefix="₹" data-suffix=" Cr">₹125 Cr</strong><span>Invoices digitized and tracked</span></div>
+    <div><strong data-count="160" data-prefix="~">~160</strong><span>Users on NextGen Tracker</span></div>
+    <div><strong>80–90%</strong><span>Of operations running on SOPs I designed</span></div>
+    <div><strong data-count="12">12</strong><span>In-house tools and trackers built</span></div>
+  </div>
+
+  <p class="flow-title reveal">How the data flows</p>
+  <div class="flow reveal">
+    <div class="track"><i></i><i></i></div>
+    <div class="node"><small>01 · SOURCE</small><b>Client BOQ</b><p>Converted into R'Dash format with reference codes. Client descriptions are never altered.</p></div>
+    <div class="node"><small>02 · CONTROL</small><b>R'Dash ERP</b><p>Every order is raised from the BOQ, with budget, quantity and rate checks and a regional approval hierarchy.</p></div>
+    <div class="node"><small>03 · EXECUTION</small><b>Orders → Bills → Pay</b><p>POs, invoices, payments, NT items and deductions, all capped at order value.</p></div>
+    <div class="node"><small>04 · AUTOMATION</small><b>Sheets + Apps Script</b><p>Scheduled syncs, nightly refreshes and web apps for the teams.</p></div>
+    <div class="node"><small>05 · DECISIONS</small><b>Leadership view</b><p>Margin, claims, cash flow and Power BI dashboards for the MD & Chairman.</p></div>
+  </div>
+
+  <div class="pillars">
+    <div class="pillar reveal" style="--g:linear-gradient(90deg,#7fe0cf,#3fb7a3)"><h3>ERP & commercial control</h3><p>Getting the contract right inside the system.</p>
+      <button class="build" data-id="boq-rdash">BOQ → R'Dash Converter <span>→</span></button>
+      <button class="build" data-id="nt-claims">NT Claims Tracker <span>→</span></button>
+      <button class="build" data-id="boq-bom">BOQ → Material BOM Builder <span>→</span></button>
+    </div>
+    <div class="pillar reveal" style="--g:linear-gradient(90deg,#8fb8ff,#4a6fd1)"><h3>Financial visibility</h3><p>Numbers that management can act on.</p>
+      <button class="build" data-id="margin">R'Dash Margin Tracker <span>→</span></button>
+      <button class="build" data-id="billing-hub">BOQ Billing, Planning & Progress Hub <span>→</span></button>
+      <button class="build" data-id="invoice-register">Invoice Register for Accounts <span>→</span></button>
+      <button class="build" data-id="cashflow">Cash Flow Projection Model <span>→</span></button>
+    </div>
+    <div class="pillar reveal" style="--g:linear-gradient(90deg,#f5c26b,#e98a52)"><h3>Org-wide tools & SOPs</h3><p>Replacing paper, calls and email chains.</p>
+      <button class="build" data-id="nextgen-tracker">NextGen Tracker <span>→</span></button>
+      <button class="build" data-id="compliance">Compliance Control Center <span>→</span></button>
+      <button class="build" data-id="manpower">Manpower Tracker <span>→</span></button>
+      <button class="build" data-id="meeting-rooms">Meeting Room Booking <span>→</span></button>
+      <button class="build" data-id="visitor-log">Visitor Log System <span>→</span></button>
+    </div>
+  </div>
+  <div class="lead-strip">
+    <div class="reveal"><b>Board-level sign-off.</b> I present every implementation and its benefits to the MD & Chairman before go-ahead.</div>
+    <div class="reveal"><b>Consultant partner.</b> I support the Datachamps finance & ops data engagement and built the all-projects data model that feeds its Power BI dashboards.</div>
+    <div class="reveal"><b>Contract hygiene.</b> I handle variations and NT items, delay and EOT tracking, and vendor short-close and closure.</div>
+  </div>
+</div></section>
+
 <section id="projects"><div class="wrap">
-  <div class="section-head reveal"><div class="eyebrow">Selected builds</div><h2>Systems I've designed and built.</h2><p>Each one replaced a manual process and is in daily use. Click any project to see what it does and how it works.</p></div>
+  <div class="section-head reveal"><div class="eyebrow">Selected builds</div><h2>Systems I've designed and built.</h2><p>Each one replaced a manual process. Click any project to see what it does and how it works.</p></div>
+  <div class="tabs" id="tabs">
+    <button class="tab on" data-g="all">All</button><button class="tab" data-g="erp">ERP & commercial</button><button class="tab" data-g="fin">Financial visibility</button><button class="tab" data-g="ops">Org-wide tools</button>
+  </div>
   <div class="projects" id="projectGrid"></div>
   <div class="private-note"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>These are internal company tools, so the source code isn't public. I'm happy to walk through any of them in an interview.</div>
 </div></section>
@@ -282,6 +395,18 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
     <div class="card reveal"><h3>Digital Transformation</h3><span class="chip">R'Dash ERP / SaaS</span><span class="chip">Requirements & UAT</span><span class="chip">User Training & Adoption</span><span class="chip">Process Digitization</span><span class="chip">Google Apps Script</span><span class="chip">Gemini AI</span><span class="chip">Power BI</span></div>
     <div class="card reveal"><h3>Commercial & Contracts</h3><span class="chip">BOQ Creation & Verification</span><span class="chip">PO → Invoice → Payment</span><span class="chip">Budget & Cost Control</span><span class="chip">Vendor Onboarding & Negotiation</span></div>
     <div class="card reveal"><h3>Domains</h3><span class="chip">Airport Infrastructure</span><span class="chip">MEP</span><span class="chip">C&I</span><span class="chip">Interior Fit-out</span><span class="chip">IT Infrastructure</span><span class="chip">BFSI</span></div>
+  </div>
+
+  <div class="soft-head reveal"><div class="eyebrow">Soft skills</div><h3>How I lead, with proof.</h3><p>Ownership, systems thinking and change leadership, each shown in real work.</p></div>
+  <div class="soft">
+    <div class="card reveal"><small>01</small><h3>Systems Thinking & Process Design</h3><p>I build repeatable frameworks instead of one-off fixes: SOPs, approval hierarchies and BOQ conversion rules that scale across the org.</p></div>
+    <div class="card reveal"><small>02</small><h3>Change Management & User Adoption</h3><p>I moved site, billing and accounts teams and vendors from manual trackers onto the ERP and in-house tools. NextGen Tracker now has ~160 users.</p></div>
+    <div class="card reveal"><small>03</small><h3>Cross-Functional Stakeholder Management</h3><p>I align Contracts, Purchase, Procurement, Accounts, Finance, Site and leadership, who each speak a different language.</p></div>
+    <div class="card reveal"><small>04</small><h3>Analytical Problem-Solving & Bias for Action</h3><p>I spot manual friction and ship a working tool fast. When the ERP couldn't do projections, I built the cash-flow model myself.</p></div>
+    <div class="card reveal"><small>05</small><h3>Executive Reporting & Communication</h3><p>I present every implementation to the MD & Chairman and build the margin and claims dashboards leadership reviews.</p></div>
+    <div class="card reveal"><small>06</small><h3>Vendor Coordination & Onboarding</h3><p>I own the vendor lifecycle from onboarding to short-close. The manpower tracker flags underperforming vendors early.</p></div>
+    <div class="card reveal"><small>07</small><h3>Operational Ownership & Governance</h3><p>Order value caps every invoice and payment. Every spend follows an approval hierarchy, and DPR and compliance tracking stay on schedule.</p></div>
+    <div class="card reveal"><small>08</small><h3>Adaptability & Self-Directed Learning</h3><p>I'm an electrical engineer who taught himself Apps Script, clasp, Supabase and AI tooling to fix real bottlenecks.</p></div>
   </div>
 
 </div></section>
@@ -343,7 +468,134 @@ footer .inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap
 */
 const PROJECTS = [
   {
-    id:'nextgen-tracker', tag:'Task & MOM management', title:'NextGen Tracker',
+    id:'margin', group:'fin', tag:'Margin & cost control', title:"R'Dash Margin Tracker",
+    sub:"A live margin view of the airport project, built from ERP data and served as a web dashboard.",
+    summary:"Pulls BOQ, orders, POs, invoices and payments from the ERP to show client value against vendor cost, line by line, with a web dashboard for management.",
+    glyph:'<path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 6-7"/><circle cx="20" cy="6" r="1.5"/>',
+    facts:[['Project','Lucknow Intl. Airport (~₹347 Cr)'],['Built with','R\'Dash · Sheets · Apps Script'],['Scale','All active projects']],
+    problem:"The ERP held every order and bill but couldn't answer management's question: are we making money on this project, and where are we leaking?",
+    built:"A Google Sheets model fed from R'Dash that lines up client BOQ value against vendor order, PO, invoice and payment data, plus an Apps Script web dashboard on top. It later grew into an all-projects workbook that new projects join automatically.",
+    features:[
+      'Client value vs. order value for every BOQ line and package',
+      'Every order line for every active project, tagged by BOQ code or "Non BOQ"',
+      'Deductions on vendor orders and billed-to-date quantity and amount per line',
+      'Flags orders to short-close where vendors left site with work incomplete',
+      'Scheduled refresh, with new projects picked up automatically and test projects excluded',
+      'Fixed data structure that feeds the Power BI dashboards built with consultants'
+    ],
+    impact:"Management gets project margin and leakage in one view, and the same data model now feeds the organisation's BI dashboards.",
+    stack:["R'Dash ERP",'Google Sheets','Google Apps Script','Power BI (data model)'],
+    shots:[]
+  },
+  {
+    id:'nt-claims', group:'erp', tag:'Variations & claims', title:'NT Claims Tracker',
+    sub:'Tracks every non-tendered (NT) and non-BOQ order line from ERP order to client approval.',
+    summary:'Separates NT items that can be claimed from the client from supporting work that can\'t, and tracks client approval status for each.',
+    glyph:'<path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/>',
+    facts:[['Source',"R'Dash order module"],['Built with','Sheets · Apps Script web app'],['Users','Contracts & billing']],
+    problem:'Vendors were sometimes given extra work outside the client BOQ. Without a register, claimable items went unclaimed and work was ordered before the client approved the rate.',
+    built:'A tracker built from the full ERP order module that tags every non-BOQ line and follows each claimable item through client approval, with a browser-based dashboard for status and tagging.',
+    features:[
+      'BOQ vs. Non-BOQ split for every order line',
+      'Claimable (NT) vs. not claimable, with supporting work linked to its BOQ line',
+      'Claim from client or debit to a named vendor',
+      'Approval statuses: sent, awaiting, pending, escalation needed, rejected',
+      'Flags items ordered from vendors before the client approved the rate, and notifies the owners',
+      'Compares the client rate received with the vendor order value'
+    ],
+    impact:'Extra work now turns into claims or vendor debits instead of silently eroding margin.',
+    stack:["R'Dash ERP",'Google Sheets','Google Apps Script','HTML/CSS/JS'],
+    shots:[]
+  },
+  {
+    id:'billing-hub', group:'fin', tag:'Billing · planning · progress', title:'BOQ Billing, Planning & Progress Hub',
+    sub:'One linked workbook where billing, planning and site teams work against the same client BOQ.',
+    summary:'Billing, weekly planning and site progress all run off one client BOQ, with order releases synced from the ERP and a dashboard comparing client-rate and order-rate values.',
+    glyph:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/>',
+    facts:[['Teams','Billing · Planning · Site'],['Built with','Sheets · Apps Script'],['Design','Original client Excel never touched']],
+    problem:'Billing, planning and site progress were tracked in separate files against different versions of the BOQ, so the numbers never matched.',
+    built:'A linked Google Sheets hub around the client BOQ. Each team enters data in its own colour-coded zone, ERP order data syncs in, and formulas roll everything up into one dashboard.',
+    features:[
+      'Per-vendor BOQ and Non-BOQ billing tabs, created automatically',
+      'Weekly planning projections for 26 weeks',
+      'Site progress entered on a full BOQ replica',
+      'Handles repeat orders for one line, NT items and Supply / Installation / T&C splits',
+      'Material bought on the company PO is deducted from the vendor order, with bills capped at net order value',
+      'Colour key: yellow for input, blue for sync, grey for formula, orange for NT'
+    ],
+    impact:'Billing, planning and site progress now reconcile to the same BOQ line, and leadership sees client value against order value in one place.',
+    stack:['Google Sheets','Google Apps Script',"R'Dash ERP"],
+    shots:[]
+  },
+  {
+    id:'invoice-register', group:'fin', tag:'Accounts control', title:'Invoice Register for Accounts',
+    sub:"Every client and vendor invoice from the ERP, refreshed nightly for the Accounts team.",
+    summary:'Gives Accounts a nightly-refreshed register of all client and vendor invoices across projects, with Tally booking and payment status.',
+    glyph:'<path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/>',
+    facts:[['Scope','All projects · client + vendor'],['Refresh','Nightly, automated'],['Users','Accounts & finance']],
+    problem:"Accounts had no single list of invoices raised in the ERP, so checking whether each one was booked in Tally and paid was manual.",
+    built:"An automated register that pulls every R'Dash invoice into one Google Sheet each night, ready for the Accounts team to reconcile.",
+    features:[
+      'All client and vendor invoices across projects',
+      'Tally booking status and payments against each invoice',
+      'Scheduled nightly refresh before midnight',
+      'One shared view across ERP, Accounts and Finance'
+    ],
+    impact:'Accounts reconcile from one list instead of exporting and stitching ERP reports.',
+    stack:["R'Dash ERP",'Google Sheets','Scheduled automation'],
+    shots:[]
+  },
+  {
+    id:'boq-rdash', group:'erp', tag:'ERP data setup', title:"BOQ → R'Dash Converter",
+    sub:"A repeatable method, and now a tool, for turning messy client Excel BOQs into ERP-ready uploads.",
+    summary:"Converts unformatted client BOQs into the R'Dash upload template, with reference codes written back into the client file for traceability.",
+    glyph:'<path d="M4 6h10M4 12h7M4 18h10"/><path d="M15 9l5 3-5 3"/>',
+    facts:[['First used on','Lucknow Intl. Airport'],['Output',"R'Dash BOQ upload"],['Rule','Descriptions never altered']],
+    problem:'Client BOQs arrive as irregular Excel sheets with merged descriptions and nested headings. Re-keying them into the ERP was slow and error-prone.',
+    built:'Documented conversion rules covering naming, description stitching, rates, units and codes, then turned them into a reusable tool that does the reformatting.',
+    features:[
+      'Item names from the client heading, the parent group or the lead phrase',
+      'Descriptions stitched verbatim from multi-row specs',
+      'Budget rate derived from client rate; quantities and rates to 2 dp; GST and units normalised',
+      'Discipline-wise sections: Arch & ID, Facade, Electrical, HVAC, FF, PHE, Landscape, NT',
+      'Client BOQ reference and unique code written into both files'
+    ],
+    impact:"Any new project's BOQ can go into the ERP quickly and consistently, and every line can be traced back to the client document.",
+    stack:['Excel','R\'Dash ERP','Claude (AI)'],
+    shots:[]
+  },
+  {
+    id:'boq-bom', group:'erp', tag:'Procurement planning', title:'BOQ → Material BOM Builder',
+    sub:'Package-wise material bills of materials derived from the client BOQ and the project drawings.',
+    summary:'Builds a material BOM for each package (Arch ID, Facade, Landscape) from the BOQ and drawings, with editable norms and wastage.',
+    glyph:'<path d="M21 16V8l-9-5-9 5v8l9 5z"/><path d="M3.3 7L12 12l8.7-5M12 22V12"/>',
+    facts:[['Packages','Arch ID · Facade · Landscape'],['Inputs','Client BOQ + drawings'],['Output','Excel BOM']],
+    problem:'Procurement needed material quantities, but the BOQ only lists work items, and working out materials by hand for each package took days.',
+    built:'A consistent, package-by-package BOM format that breaks each BOQ line into materials using the drawings, with norms and wastage kept editable.',
+    features:[
+      'One standard format across packages',
+      'Editable consumption norms and wastage',
+      'Trade-wise material totals for procurement'
+    ],
+    impact:'Procurement gets material quantities for each package in a consistent format, ready for planning.',
+    stack:['Excel','Project drawings','Claude (AI)'],
+    shots:[]
+  },
+  {
+    id:'cashflow', group:'fin', tag:'Forecasting', title:'Cash Flow Projection Model',
+    sub:"A construction cash-flow projection built for management, covering what the ERP can't forecast.",
+    summary:"Management asked for cash-flow projections the ERP couldn't produce. I built the model in Google Sheets and proposed it to leadership.",
+    glyph:'<path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>',
+    facts:[['Requested by','Management'],['Built with','Google Sheets'],['Gap filled','ERP has no projections']],
+    problem:"The ERP records what has happened but can't project what will. Management needed forward visibility of cash in and out.",
+    built:'A projection model in Google Sheets that forecasts construction cash flow, proposed to management as the planning tool.',
+    features:['Forward projection of inflows and outflows','Built around actual project data','Presented and proposed to leadership'],
+    impact:'Gives leadership forward cash visibility that the ERP alone could not provide.',
+    stack:['Google Sheets'],
+    shots:[]
+  },
+  {
+    id:'nextgen-tracker', group:'ops', tag:'Task & MOM management', title:'NextGen Tracker',
     sub:'An organisation-wide task and meeting-minutes tracker with role-based access, delegation and automated reminders.',
     summary:'Organisation-wide task and meeting-minutes tracker with AI extraction of action items, delegation and automatic due-date alerts.',
     glyph:'<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2h9"/>',
@@ -365,7 +617,7 @@ const PROJECTS = [
     shots:[]
   },
   {
-    id:'compliance', tag:'Governance', title:'Compliance Control Center',
+    id:'compliance', group:'ops', tag:'Governance', title:'Compliance Control Center',
     sub:'A central system for organisation, project and vendor compliance with expiry tracking and document storage.',
     summary:'Tracks organisation, project and vendor compliance in one place, with automatic expiry status, document storage and email alerts.',
     glyph:'<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/>',
@@ -387,7 +639,7 @@ const PROJECTS = [
     shots:[]
   },
   {
-    id:'visitor-log', tag:'Access & security', title:'Visitor Log System',
+    id:'visitor-log', group:'ops', tag:'Access & security', title:'Visitor Log System',
     sub:'A digital visitor register that replaced the paper logbook at reception.',
     summary:'Digital visitor register with check-in and check-out, visit types, host lookup from the employee directory and a live dashboard.',
     glyph:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/>',
@@ -408,7 +660,7 @@ const PROJECTS = [
     shots:[]
   },
   {
-    id:'meeting-rooms', tag:'Workplace', title:'Meeting Room Booking System',
+    id:'meeting-rooms', group:'ops', tag:'Workplace', title:'Meeting Room Booking System',
     sub:'Room booking with real-time conflict detection and live availability.',
     summary:'Replaced manual room coordination with live availability, real-time conflict detection and automated notifications.',
     glyph:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8 14h3v3H8z"/>',
@@ -426,7 +678,7 @@ const PROJECTS = [
     shots:[]
   },
   {
-    id:'manpower', tag:'Workforce reporting', title:'Manpower Reporting Automation',
+    id:'manpower', group:'ops', tag:'Workforce reporting', title:'Manpower Reporting Automation',
     sub:'Automated consolidation of site manpower data into ready-made reports.',
     summary:'Consolidates site manpower data automatically and replaces recurring manual reports with live visibility.',
     glyph:'<path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8"/>',
@@ -450,8 +702,8 @@ const svg = g => `<svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="cur
 
 // Cards
 $('#projectGrid').innerHTML = PROJECTS.map((p,i) => `
-  <button class="card project reveal${i===0?' featured':''}" data-id="${p.id}" aria-haspopup="dialog">
-    <div class="thumb"><span class="badge">${p.tag}</span>${p.shots.length ? `<img src="${p.shots[0].src}" alt="" loading="lazy">` : svg(p.glyph)}</div>
+  <button class="card project reveal${i===0?' featured':''}" data-id="${p.id}" data-g="${p.group}" aria-haspopup="dialog">
+    <div class="thumb ${p.group==='erp'?'t1':p.group==='fin'?'t2':''}"><span class="badge">${p.tag}</span>${p.shots.length ? `<img src="${p.shots[0].src}" alt="" loading="lazy">` : svg(p.glyph)}</div>
     <div class="body"><h3>${p.title}</h3><p>${p.summary}</p><div class="more">View details →</div></div>
   </button>`).join('');
 
@@ -482,6 +734,12 @@ dlg.addEventListener('cancel', clearProjectHash); // Esc
 dlg.addEventListener('close', clearProjectHash);
 $('#projectGrid').addEventListener('click', e => { const c = e.target.closest('.project'); if(c) openProject(c.dataset.id); });
 $('#dlgClose').addEventListener('click', closeProject);
+document.querySelectorAll('.build').forEach(b => b.addEventListener('click', () => openProject(b.dataset.id)));
+$('#tabs').addEventListener('click', e => {
+  const t = e.target.closest('.tab'); if(!t) return;
+  document.querySelectorAll('.tab').forEach(x => x.classList.toggle('on', x === t));
+  document.querySelectorAll('#projectGrid .project').forEach(c => { const hide = t.dataset.g !== 'all' && c.dataset.g !== t.dataset.g; c.classList.toggle('hide', hide); c.classList.toggle('featured', !hide && t.dataset.g === 'all' && c === c.parentElement.firstElementChild); if(!hide) c.classList.add('show'); });
+});
 dlg.addEventListener('click', e => { if(e.target === dlg) closeProject(); });
 if(location.hash.startsWith('#project-')) openProject(location.hash.slice(9));
 
